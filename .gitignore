@@ -1,0 +1,13 @@
+node_modules/
+.private/
+.tmp/
+.cache/
+*.log
+*.jsonl
+*.tgz
+*.html
+.env*
+.DS_Store
+dist/
+coverage/
+*.local.json
